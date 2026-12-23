@@ -1,0 +1,18 @@
+أريد بناء تطبيق Flutter عربي RTL حقيقي ومنظم مستوحى من "roznamaaa" (الحزمة المرجعية: com.roznamaaa).
+
+قواعد مهمة جداً للنسخة الأولى:
+- الحد الأقصى لشريط التنقل السفلي هو 3 إلى 4 تبويبات فقط (لا تزد عن 4 تبويبات).
+- كل شاشة وزر يجب أن يؤدي وظيفة حقيقية بمنطق فعلي وبيانات واضحة.
+- ممنوع استخدام نوافذ AlertDialog وصفية فارغة أو رسائل «قريباً» أو «جاري فتح».
+- ممنوع إنشاء placeholder_screen.dart مشترك أو عداد + / - وهمي.
+- تصميم Material 3 متناسق مع RTL كامل.
+
+ألوان مقترحة من التطبيق الأصلي:
+background_dark: #ff444444 | background_light: #ffffffff | call_notification_answer_color: #ff1d873b | call_notification_decline_color: #ffd93025 | error_color_material_light: #ffff5722 | material_deep_teal_500: #ff008577
+
+الشاشات الحقيقية المرجعية (تمت تصفية شاشات الإعلانات والنظام تلقائياً):
+- MainActivity
+- AdhanActivity
+
+الخطوط المتاحة في الأصول:
+ALMONIEE.otf, Arial-Bold.ttf, Arial.ttf, BubblegumSans-Regular.ttf, Cairo-Black.ttf, Cairo-Bold.ttf, Cairo-ExtraBold.ttf, Cairo-ExtraLight.ttf, Cairo-Light.ttf, Cairo-Medium.ttf
